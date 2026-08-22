@@ -1,0 +1,17 @@
+# NetBeans / Ant
+build/
+dist/
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Sistema
+.DS_Store
+Thumbs.db
